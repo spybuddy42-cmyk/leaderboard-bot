@@ -17,7 +17,7 @@ const TITLES = {
   alltime: "<a:trophy1:1579798812653002783>   `All time Message Leaderboard`",
   monthly: "<a:calender:1579792941025861702>   `Monthly Message Leaderboard`",
   weekly: "<a:calender:1579792941025861702>   `Weekly Message Leaderboard`",
-  daily: "<a:Clock:1552928812503924787>   `Daily Message Leaderboard`",
+  daily: "<a:Clock:1579808638841655347>   `Daily Message Leaderboard`",
 };
 
 export function defaultConfig(type) {
